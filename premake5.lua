@@ -1,6 +1,6 @@
 -- glfw
 
-require("premake", ">=5.0.0-beta6")
+require("premake", ">=5.0.0")
 
 project "glfw"
   kind "StaticLib"
